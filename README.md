@@ -34,6 +34,14 @@ Before you begin, ensure you have met the following requirements:
 
 ## Installing orgpy
 
+### 🍺 Homebrew (macOS arm64 & Linux)
+
+```bash
+brew install 2KAbhishek/tap/orgpy
+```
+
+### 🛠️ From Source
+
 To install orgpy, follow these steps:
 
 ```bash
